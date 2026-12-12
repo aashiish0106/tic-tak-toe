@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0px;
+}
+
+body{
+    background-color: rgb(255, 96, 130);
+    text-align: center;
+    display: flex;
+    justify-content: center;   /* horizontal */
+    align-items: center;       /* vertical */
+}
+
+#container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    width: 150px;
+}
+
+.box{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 50px;
+
+}
